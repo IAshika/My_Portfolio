@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashika I | UI/UX & Frontend Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="logo">A<span>I</span></a>
+  <div class="nav-right">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="nav-hire">Contact</a></li>
+    </ul>
+    <button class="theme-btn" id="themeBtn" title="Toggle theme">🌙</button>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="hero-content">
+    <h1 class="hero-name">
+      Ashika I<br>
+    </h1>
+    <div class="hero-typerow">
+      <span class="hero-iam">I am a</span>
+      <span class="typed-wrap" id="typed"></span>
+    </div>
+    <p class="hero-desc">Bridging the gap between creative UI/UX design and technical frontend implementation. Certified Trainee from Magic Bus India Foundation.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work →</a>
+      <a href="#contact" class="btn btn-outline">Hire Me</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/IAshika" target="_blank" class="soc" title="GitHub">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/ashikaiyyanar2709" target="_blank" class="soc" title="LinkedIn">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452H17.02v-5.569c0-1.327-.025-3.037-1.85-3.037-1.852 0-2.136 1.445-2.136 2.939v5.667H9.61V9h3.29v1.561h.046c.458-.869 1.577-1.785 3.247-1.785 3.474 0 4.114 2.285 4.114 5.26v6.416zM5.337 7.433a1.912 1.912 0 110-3.824 1.912 1.912 0 010 3.824zm1.643 13.019H3.694V9h3.286v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a href="https://www.behance.net/ashikaiyyanar" target="_blank" class="soc" title="Behance">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.726zm-7.726-3h3.543c-.065-1.543-.623-2.348-1.672-2.348-1.084 0-1.749.806-1.871 2.348zM7.448 6.261C8.087 6.067 8.508 5.486 8.508 4.9c0-1.437-1.049-1.9-2.26-1.9H1v10h5.254c1.536 0 2.771-.727 2.771-2.432 0-1.006-.494-1.892-1.577-2.307zM3.682 5.168h1.688c.703 0 1.262.138 1.262.912 0 .704-.453.938-1.09.938H3.682V5.168zm3.086 6.126c0 .809-.553 1.054-1.284 1.054H3.682V9.927H5.56c.77 0 1.208.298 1.208 1.367z"/></svg>
+      </a>
+      <a href="mailto:ashikaiyyanar@gmail.com" class="soc" title="Email">
+        <svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0l-9.75 6.75L2.25 6.75"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="reveal"><span class="sec-tag">About Me</span></div>
+  <h2 class="sec-title reveal d1">Who I <span>Am</span></h2>
+  <div class="about-grid">
+    <div class="about-text reveal d1">
+      <p>I'm a Computer Science graduate and creative technologist with a dual focus — building solid frontends and designing intuitive user experiences. I bridge the gap between design and engineering.</p>
+      <p>My approach starts with user research, flows through wireframes and prototypes, and lands in clean, accessible code. I thrive on turning complex problems into simple, beautiful interfaces.
+      <div class="about-details">
+        <div class="det"><span class="lbl">Email</span> ashikaiyyanar@gmail.com</div>
+        <div class="det"><span class="lbl">Location</span> Chennai, India</div>
+      </div>
+    </div>
+    <div class="about-edu reveal d2">
+      <div class="edu-item">
+        <div class="edu-deg">B.E. Computer Science & Engineering</div>
+        <div class="edu-sch">Sri Muthukumaran Institute of Technology, Anna University</div>
+        <span class="edu-yr">2021 – 2025</span>
+      </div>
+      <div class="edu-item">
+        <div class="edu-deg">Frontend & UI/UX Trainee</div>
+        <div class="edu-sch">Magic Bus India Foundation, Medavakkam, Chennai</div>
+        <span class="edu-yr">Sep 2025 – Jan 2026</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="reveal"><span class="sec-tag">My Tech Stack</span></div>
+  <h2 class="sec-title reveal d1">Skills & <span>Tools</span></h2>
+  <div class="skills-grid">
+    <div class="sk-card reveal d1">
+      <div class="sk-icon">💻</div>
+      <div class="sk-name">Frontend Dev</div>
+      <div class="sk-tags">
+        <span class="sk-tag">HTML5</span><span class="sk-tag">CSS3</span><span class="sk-tag">JavaScript ES6</span><span class="sk-tag">React JS</span><span class="sk-tag">Bootstrap</span>
+      </div>
+    </div>
+    <div class="sk-card reveal d2">
+      <div class="sk-icon">🎨</div>
+      <div class="sk-name">UI Design</div>
+      <div class="sk-tags">
+        <span class="sk-tag">High-Fidelity Prototyping</span><span class="sk-tag">Design Systems</span><span class="sk-tag">Typography</span><span class="sk-tag">Color Strategy</span><span class="sk-tag">Visual Hierarchy</span>
+      </div>
+    </div>
+    <div class="sk-card reveal d1">
+      <div class="sk-icon">🔬</div>
+      <div class="sk-name">UX Research</div>
+      <div class="sk-tags">
+        <span class="sk-tag">User Research</span><span class="sk-tag">Personas</span><span class="sk-tag">User Flows</span><span class="sk-tag">Wireframing</span><span class="sk-tag">Usability Testing</span><span class="sk-tag">IA</span>
+      </div>
+    </div>
+    <div class="sk-card reveal d2">
+      <div class="sk-icon">🛠</div>
+      <div class="sk-name">Tools & CMS</div>
+      <div class="sk-tags">
+        <span class="sk-tag">Figma</span><span class="sk-tag">Adobe Photoshop</span><span class="sk-tag">WordPress</span><span class="sk-tag">Git &amp; GitHub</span><span class="sk-tag">VS Code</span><span class="sk-tag">SQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="proj-intro">
+    <div class="reveal"><span class="sec-tag">Featured Projects</span></div>
+    <h2 class="sec-title reveal d1">Things I've <span>Built</span></h2>
+    <p class="sec-sub reveal d2">Hover or tap the project image to explore links.</p>
+  </div>
+  <div class="projects-grid">
+
+    <!-- CHATIFY -->
+    <div class="proj-card reveal">
+      <div class="proj-thumb" id="t0" onclick="tap(0)">
+        <img src="Chatify.jpg" alt="Chatify - Real-time Chat Application" loading="lazy">
+        <div class="thumb-overlay">
+          <a href="https://github.com/IAshika/Chatify_Mini_Project" target="_blank" class="ov-btn ov-gh" onclick="event.stopPropagation()">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://iashika.github.io/Chatify_Mini_Project/" target="_blank" class="ov-btn ov-live" onclick="event.stopPropagation()">
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">Chat Application</div>
+        <div class="proj-name">Chatify</div>
+        <div class="proj-desc">A real-time chat application with a clean, intuitive interface. Built with React — featuring smooth messaging UI, real-time updates, and mobile-first responsive design.</div>
+        <div class="proj-tags"><span class="p-tag">React JS</span><span class="p-tag">JavaScript</span><span class="p-tag">CSS3</span><span class="p-tag">Real-time</span></div>
+        <div class="proj-links">
+          <a href="https://github.com/IAshika/Chatify_Mini_Project" target="_blank" class="plb plb-gh">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://iashika.github.io/Chatify_Mini_Project/" target="_blank" class="plb plb-live">
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3D SPACE SHOOTER -->
+    <div class="proj-card reveal d1">
+      <div class="proj-thumb" id="t1" onclick="tap(1)">
+        <img src="space_shooter.jpg" alt="3D Space Shooter Game" loading="lazy">
+        <div class="thumb-overlay">
+          <a href="https://github.com/IAshika/Space_Shooter" target="_blank" class="ov-btn ov-gh" onclick="event.stopPropagation()">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://iashika.github.io/Space_Shooter/" target="_blank" class="ov-btn ov-live" onclick="event.stopPropagation()">
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">Game Development</div>
+        <div class="proj-name">3D Space Shooter</div>
+        <div class="proj-desc">An interactive 3D space shooter with real-time player movement, shooting mechanics, and collision handling. Visually immersive scene built with Three.js and optimized for performance.</div>
+        <div class="proj-tags"><span class="p-tag">React JS</span><span class="p-tag">Three.js</span><span class="p-tag">3D / WebGL</span><span class="p-tag">Game Dev</span></div>
+        <div class="proj-links">
+          <a href="https://github.com/IAshika/Space_Shooter" target="_blank" class="plb plb-gh">
+            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            GitHub
+          </a>
+          <a href="https://iashika.github.io/Space_Shooter/" target="_blank" class="plb plb-live">
+            <svg fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- LINKHEALTH MONITOR -->
+    <div class="proj-card reveal d2">
+      <div class="proj-thumb" id="t2" onclick="tap(2)">
+        <img src="linkhealth_monitor.png" alt="LinkHealth Monitor - SEO Dashboard" loading="lazy">
+        <div class="thumb-overlay">
+          <a href="https://www.figma.com/design/QjuNQcNrdZOVUxonMZyNIN/Untitled?node-id=0-1&t=6g8cCzUsQm66tQNw-1" target="_blank" class="ov-btn ov-fig" onclick="event.stopPropagation()">
+            <svg viewBox="0 0 38 57" style="width:14px;height:14px"><path d="M19 28.5A9.5 9.5 0 1028.5 19 9.5 9.5 0 0019 28.5z" fill="#1ABCFE"/><path d="M9.5 47.5A9.5 9.5 0 0019 38v-9.5H9.5a9.5 9.5 0 000 19z" fill="#0ACF83"/><path d="M9.5 19H19V.5H9.5a9.5 9.5 0 000 19z" fill="#FF7262"/><path d="M19 .5H28.5a9.5 9.5 0 010 19H19V.5z" fill="#F24E1E"/><path d="M28.5 19H19v19h9.5a9.5 9.5 0 000-19z" fill="#A259FF"/></svg>
+            View Figma
+          </a>
+        </div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-num">UI/UX Case Study</div>
+        <div class="proj-name">LinkHealth Monitor</div>
+        <div class="proj-desc">A beginner-friendly SEO link health dashboard with 25+ responsive screens, personas, journey maps, and a full Figma design system — reducing manual analysis time by 40%.</div>
+        <div class="proj-tags"><span class="p-tag">Figma</span><span class="p-tag">UX Research</span><span class="p-tag">Prototyping</span><span class="p-tag">Dashboard</span></div>
+        <div class="proj-links">
+          <a href="https://www.figma.com/design/QjuNQcNrdZOVUxonMZyNIN/Untitled?node-id=0-1&t=6g8cCzUsQm66tQNw-1" target="_blank" class="plb plb-live" style="flex:unset;width:100%">
+            <svg viewBox="0 0 38 57" style="width:13px;height:13px"><path d="M19 28.5A9.5 9.5 0 1028.5 19 9.5 9.5 0 0019 28.5z" fill="#1ABCFE"/><path d="M9.5 47.5A9.5 9.5 0 0019 38v-9.5H9.5a9.5 9.5 0 000 19z" fill="#0ACF83"/><path d="M9.5 19H19V.5H9.5a9.5 9.5 0 000 19z" fill="#FF7262"/><path d="M19 .5H28.5a9.5 9.5 0 010 19H19V.5z" fill="#F24E1E"/><path d="M28.5 19H19v19h9.5a9.5 9.5 0 000-19z" fill="#A259FF"/></svg>
+            View Figma Design
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="reveal"><span class="sec-tag">Get In Touch</span></div>
+    <h2 class="contact-big reveal d1">Let's Build<br>Something <span class="ac">Great.</span></h2>
+    <p class="c-sub reveal d2">I'm available for fresher opportunities in UI/UX and Frontend Development.</p>
+    <a href="mailto:ashikaiyyanar@gmail.com" class="c-email reveal d2">ashikaiyyanar@gmail.com</a>
+    <div class="c-socials reveal d3">
+      <a href="https://www.linkedin.com/in/ashikaiyyanar2709" target="_blank" class="c-pill">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452H17.02v-5.569c0-1.327-.025-3.037-1.85-3.037-1.852 0-2.136 1.445-2.136 2.939v5.667H9.61V9h3.29v1.561h.046c.458-.869 1.577-1.785 3.247-1.785 3.474 0 4.114 2.285 4.114 5.26v6.416zM5.337 7.433a1.912 1.912 0 110-3.824 1.912 1.912 0 010 3.824zm1.643 13.019H3.694V9h3.286v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://github.com/IAshika" target="_blank" class="c-pill">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        GitHub
+      </a>
+      <a href="https://www.behance.net/ashikaiyyanar" target="_blank" class="c-pill">
+        <svg fill="currentColor" viewBox="0 0 24 24"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.726zm-7.726-3h3.543c-.065-1.543-.623-2.348-1.672-2.348-1.084 0-1.749.806-1.871 2.348zM7.448 6.261C8.087 6.067 8.508 5.486 8.508 4.9c0-1.437-1.049-1.9-2.26-1.9H1v10h5.254c1.536 0 2.771-.727 2.771-2.432 0-1.006-.494-1.892-1.577-2.307zM3.682 5.168h1.688c.703 0 1.262.138 1.262.912 0 .704-.453.938-1.09.938H3.682V5.168zm3.086 6.126c0 .809-.553 1.054-1.284 1.054H3.682V9.927H5.56c.77 0 1.208.298 1.208 1.367z"/></svg>
+        Behance
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <strong>Ashika I</strong> · Designed & Coded from scratch.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
